@@ -1,1 +1,3 @@
-Welcome to the libemuls wiki!
+# Home
+
+- [CHIP-8](chip_8)
