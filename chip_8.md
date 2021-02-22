@@ -15,6 +15,24 @@
   - rust: https://stasiak.at/updating-sdl2-audio-callback-data-in-rust.html
   - rust2: https://github.com/Rust-SDL2/rust-sdl2/blob/master/examples/audio-queue-squarewave.rs
 
-## Keys
+## Running the emulator
 
-`WASD`.
+Keys: `WASD`.
+
+Commands:
+
+```sh
+# Generic invocation
+#
+cargo run --bin emu-chip_8-sdl -- /path/to/rom
+
+# Help
+#
+cargo run --bin emu-chip_8-sdl -- --help
+```
+
+Sample game execution:
+
+```sh
+cargo run --bin emu-chip_8-sdl -- <(curl -L 'https://github.com/JohnEarnest/chip8Archive/blob/master/roms/flightrunner.ch8?raw=true')
+```
