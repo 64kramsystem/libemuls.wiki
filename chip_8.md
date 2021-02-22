@@ -14,3 +14,7 @@
   - beep: https://stackoverflow.com/a/10111570 (source: https://is.gd/V0TZ4E)
   - rust: https://stasiak.at/updating-sdl2-audio-callback-data-in-rust.html
   - rust2: https://github.com/Rust-SDL2/rust-sdl2/blob/master/examples/audio-queue-squarewave.rs
+
+## Keys
+
+`WASD`.
